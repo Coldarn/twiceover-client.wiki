@@ -1,1 +1,1 @@
-[Twice-Over Architecture](architecture.md)
+[Twice-Over Architecture](Twice-Over Architecture)
