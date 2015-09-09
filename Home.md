@@ -1,1 +1,1 @@
-[Twice-Over Architecture](../doc/Architecture.md)
+[Twice-Over Architecture](../blob/master/doc/Architecture.md)
